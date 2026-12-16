@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Ethan writes code — useful software, expressive interfaces, and odd little tools" src="./assets/hero-light.svg" width="100%">
-</picture>
+<img alt="Ethan writes code: a terminal-style profile with an ASCII portrait, workbench, and projects" src="./assets/profile-dark.svg" width="100%">
 
 <br>
 
